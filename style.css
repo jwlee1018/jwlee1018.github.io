@@ -89,3 +89,71 @@ body {
     height: 230px;
   }
 }
+
+
+.publication-section {
+  margin-top: 100px;
+}
+
+.section-title {
+  text-align: center;
+  font-size: 52px;
+  font-weight: 800;
+  margin-bottom: 90px;
+}
+
+.pub-category {
+  margin-bottom: 90px;
+}
+
+.category-title {
+  text-align: center;
+  font-size: 42px;
+  font-weight: 800;
+  margin-bottom: 90px;
+}
+
+.publication-year h4 {
+  font-size: 46px;
+  font-weight: 700;
+  margin: 0;
+  padding-bottom: 4px;
+  border-bottom: 3px solid #222;
+}
+
+.publication-item {
+  margin-top: 36px;
+  margin-bottom: 58px;
+}
+
+.paper-title {
+  font-size: 25px;
+  font-weight: 700;
+  margin: 0 0 8px;
+  line-height: 1.35;
+}
+
+.paper-title a {
+  color: #00008b;
+  text-decoration: underline;
+}
+
+.paper-authors {
+  font-size: 24px;
+  font-weight: 600;
+  margin: 0 0 8px;
+  line-height: 1.35;
+}
+
+.paper-venue {
+  font-size: 23px;
+  margin: 0;
+  line-height: 1.35;
+}
+
+.empty-text {
+  font-size: 22px;
+  color: #777;
+  margin-top: 30px;
+}
+
