@@ -92,44 +92,44 @@ body {
 
 
 .publication-section {
-  margin-top: 90px;
+  margin-top: 80px;
 }
 
 .section-title {
   text-align: center;
-  font-size: 44px;
-  font-weight: 800;
-  margin-bottom: 70px;
-}
-
-.pub-category {
-  margin-bottom: 70px;
-}
-
-.category-title {
-  text-align: center;
-  font-size: 34px;
+  font-size: 38px;
   font-weight: 800;
   margin-bottom: 60px;
 }
 
+.pub-category {
+  margin-bottom: 65px;
+}
+
+.category-title {
+  text-align: center;
+  font-size: 28px;
+  font-weight: 800;
+  margin-bottom: 42px;
+}
+
 .publication-year h4 {
-  font-size: 34px;
+  font-size: 26px;
   font-weight: 700;
   margin: 0;
   padding-bottom: 4px;
-  border-bottom: 3px solid #222;
+  border-bottom: 2px solid #222;
 }
 
 .publication-item {
-  margin-top: 28px;
-  margin-bottom: 46px;
+  margin-top: 24px;
+  margin-bottom: 34px;
 }
 
 .paper-title {
-  font-size: 20px;
+  font-size: 18px;
   font-weight: 700;
-  margin: 0 0 8px;
+  margin: 0 0 6px;
   line-height: 1.35;
 }
 
@@ -139,21 +139,26 @@ body {
 }
 
 .paper-authors {
-  font-size: 19px;
-  font-weight: 600;
-  margin: 0 0 8px;
+  font-size: 16px;
+  font-weight: 500;
+  margin: 0 0 6px;
   line-height: 1.35;
 }
 
 .paper-venue {
-  font-size: 18px;
+  font-size: 16px;
+  font-style: normal;
   margin: 0;
   line-height: 1.35;
 }
 
+.paper-venue em {
+  font-style: normal;
+}
+
 .empty-text {
-  font-size: 18px;
+  font-size: 16px;
   color: #777;
-  margin-top: 24px;
+  margin-top: 20px;
 }
 
