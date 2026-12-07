@@ -1,204 +1,112 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Jeongwoo Lee — Computer vision and deep learning research">
   <title>Jeongwoo Lee</title>
-  <link rel="stylesheet" href="style.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Source+Sans+3:wght@400;500;600;700&amp;family=STIX+Two+Text:ital,wght@0,400;0,500;0,600;1,400&amp;display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
 </head>
 <body>
-
-  <main class="container">
-
-    <!-- Profile -->
-    <section class="profile">
-      <div class="profile-text">
-        <h1>Jeongwoo Lee</h1>
-
-        <p>
-          I am a master's student in Electrical and Electronic Engineering at Yonsei University.
+<div class="layout" id="top">
+  <aside class="sidebar">
+    <img class="portrait" src="assets/profile.jpg" alt="Portrait of Jeongwoo Lee" width="224" height="224">
+    <h1>Jeongwoo Lee</h1>
+    <p class="tagline">Master's Student<br>Yonsei University</p>
+    <ul class="contact-links"><li><a href="https://github.com/jwlee1018">GitHub</a></li></ul>
+    <nav class="side-nav" aria-label="Sections">
+      <a href="#about">About</a>
+      <a href="#news">News</a>
+      <a href="#publications">Publications</a>
+      <a href="#education">Education</a>
+      <a href="#awards">Awards</a>
+    </nav>
+  </aside>
+  <main>
+    <section class="bio" id="about" aria-label="About me">
+      <p>I am a master's student in Electrical and Electronic Engineering at <a href="https://www.yonsei.ac.kr/">Yonsei University</a>.</p>
+      <p>My research interests include <em>computer vision and deep learning</em>. I am currently interested in robust correlation filter-based visual object tracking, point tracking, and deep learning-based perception for autonomous systems.</p>
+    </section>
+    <section id="news">
+      <h2>News</h2>
+      <ul class="news-list">
+        <li><time datetime="2026">2026</time><span>Our paper on interaction-aware traffic anomaly detection was accepted to <strong>ICEIC 2027</strong>.</span></li>
+        <li><time datetime="2026">2026</time><span>Received an <strong>Undergraduate Paper Award</strong> at the ICROS annual conference.</span></li>
+      </ul>
+    </section>
+    <section id="publications">
+      <h2>Publications</h2>
+      <h3 class="year">2027</h3>
+      <article class="pub">
+        <p class="pub-title"> Interaction-Aware Traffic Anomaly Detection via Spatiotemporal Graph </p>
+        <p class="pub-authors">
+        <strong>Jeongwoo Lee</strong>, Sangyoun Lee </p>
+        <p class="pub-venue"> The 26th International Conference on Electronics, Information, and Communication (ICEIC 2027), 2027 </p>
+        <p class="pub-type" lang="en">International Conference</p>
+      </article>
+      <h3 class="year">2026</h3>
+      <article class="pub">
+        <p class="pub-title"> Weakly Supervised Learning Based Drivable Area Detection in Snowy Environments via Ego-Trajectory </p>
+        <p class="pub-authors">
+        <strong>Jeongwoo Lee</strong>, Pil-Eun Kim, Yonghoon Ji </p>
+        <p class="pub-venue"> The 2026 23rd International Conference on Ubiquitous Robots (UR2026), 2026 </p>
+        <p class="pub-type" lang="en">International Conference</p>
+      </article>
+      <article class="pub">
+        <p class="pub-title"> SRCF: Confidence-Aware Sobolev-Regularized Correlation Filters with Feature Enhancement for Robust UAV Tracking </p>
+        <p class="pub-authors">
+        <strong>Jeongwoo Lee</strong>, Daeil Ko, Kuyong Kwon, Jaegi Hwang, Hyunsung Jang, Namkoo Ha, Sunok Kim, Pil-Eun Kim </p>
+        <p class="pub-venue">
+        <em>(Submitted)</em>
         </p>
-
-        <p>
-          My research interests include computer vision and deep learning.
-        </p>
-
-        <p>
-          I am currently interested in robust correlation filter-based visual object tracking,
-          point tracking, and deep learning-based perception for autonomous systems.
-        </p>
-
-        <div class="profile-links">
-          <a href="https://github.com/jwlee1018" target="_blank">Github</a>
-        </div>
-      </div>
-
-      <div class="profile-image">
-        <img src="assets/profile.jpg" alt="Profile photo" />
+        <p class="pub-type" lang="en">International Journal</p>
+      </article>
+      <article class="pub" lang="ko">
+        <p class="pub-title"> 동적 환경 대응을 위한 상관 필터 기반 추적 기술 ADMM 최적화 </p>
+        <p class="pub-authors">
+        <strong>이정우</strong>, 고대일, 김필은 </p>
+        <p class="pub-venue"> 2026 제어로봇시스템학회 학술대회, 2026 </p>
+        <p class="pub-award"> 학부생논문상 수상 (Undergraduate Paper Award) </p>
+        <p class="pub-type" lang="en">Domestic Conference</p>
+      </article>
+      <article class="pub" lang="ko">
+        <p class="pub-title"> 다중 신뢰도 지표 및 지수이동평균(EMA) 궤적 예측을 활용한 무인기 표적 재탐지 기법 </p>
+        <p class="pub-authors">
+        <strong>이정우</strong>, 고대일, 김필은 </p>
+        <p class="pub-venue"> 2026년도 한국항공우주학회 춘계학술대회, 2026 </p>
+        <p class="pub-type" lang="en">Domestic Conference</p>
+      </article>
+      <article class="pub" lang="ko">
+        <p class="pub-title"> 복잡한 상황에 대응 가능한 무인기 시각 객체 추적: 동적 가중치 제어 기반의 상관 필터 추적기 및 CNN 결합 확장 </p>
+        <p class="pub-authors">
+        <strong>이정우</strong>, 고대일, 권구용, 황재기, 장현성, 하남구, 김선옥, 김필은 </p>
+        <p class="pub-venue"> 방송공학회논문지, Vol. 31, No. 4, pp. 765-781, 2026</p>
+        <p class="pub-type" lang="en">Domestic Journal</p>
+      </article>
+      <article class="pub" lang="ko">
+        <p class="pub-title"> 동적 환경에서의 강건한 UAV 표적 추적: 신뢰도 기반의 적응형 DCF 재탐지 기법 </p>
+        <p class="pub-authors">
+        <strong>이정우</strong>, 고대일, 권구용, 황재기, 장현성, 하남구, 김선옥, 김필은 </p>
+        <p class="pub-venue"> 제어로봇시스템학회 논문지, Vol. 32, No. 5, pp. 580-587, 2026 </p>
+        <p class="pub-type" lang="en">Domestic Journal</p>
+      </article>
+    </section>
+    <section id="education">
+      <h2>Education</h2>
+      <div class="entry">
+        <p class="entry-title">Yonsei University</p>
+        <p class="entry-detail">Master's student in Electrical and Electronic Engineering</p>
       </div>
     </section>
-
-
-    <!-- Publications -->
-<section class="publication-section">
-  <h2 class="section-title">Publications</h2>
-
-  <!-- International Conference -->
-  <div class="pub-category">
-    <h3 class="category-title">International Conference</h3>
-
-    <div class="publication-year">
-      <h4>2027</h4>
-    </div>
-
-    <div class="publication-item">
-      <p class="paper-title">
-        Interaction-Aware Traffic Anomaly Detection via Spatiotemporal Graph
-      </p>
-
-      <p class="paper-authors">
-        <strong>Jeongwoo Lee</strong>, Sangyoun Lee
-      </p>
-
-      <p class="paper-venue">
-        The 26th International Conference on Electronics, Information, and Communication (ICEIC 2027), 2027
-      </p>
-    </div>
-
-    
-    <div class="publication-year">
-      <h4>2026</h4>
-    </div>
-
-    <div class="publication-item">
-      <p class="paper-title">
-        Weakly Supervised Learning Based Drivable Area Detection in Snowy Environments via Ego-Trajectory
-      </p>
-
-      <p class="paper-authors">
-        <strong>Jeongwoo Lee</strong>, Pil-Eun Kim, Yonghoon Ji
-      </p>
-
-      <p class="paper-venue">
-        The 2026 23rd International Conference on Ubiquitous Robots (UR2026), 2026
-      </p>
-    </div>
-  </div>
-
-
-  <!-- International Journal -->
-  <div class="pub-category">
-    <h3 class="category-title">International Journal</h3>
-  
-    <div class="publication-year">
-      <h4>2026</h4>
-    </div>
-  
-    <div class="publication-item">
-      <p class="paper-title">
-        SRCF: Confidence-Aware Sobolev-Regularized Correlation Filters with Feature Enhancement for Robust UAV Tracking
-      </p>
-  
-      <p class="paper-authors">
-        <strong>Jeongwoo Lee</strong>, Daeil Ko, Kuyong Kwon, Jaegi Hwang, Hyunsung Jang, Namkoo Ha, Sunok Kim, Pil-Eun Kim
-      </p>
-  
-      <p class="paper-venue">
-        <em>(Submitted)</em> 
-      </p>
-    </div>
-  </div>
-
-
-  <!-- Domestic Conference -->
-  <div class="pub-category">
-    <h3 class="category-title">Domestic Conference</h3>
-
-    <div class="publication-year">
-      <h4>2026</h4>
-    </div>
-
-    <div class="publication-item">
-      <p class="paper-title">
-        동적 환경 대응을 위한 상관 필터 기반 추적 기술 ADMM 최적화
-      </p>
-
-      <p class="paper-authors">
-        <strong>이정우</strong>, 고대일, 김필은
-      </p>
-
-      <p class="paper-venue">
-        2026 제어로봇시스템학회 학술대회, 2026
-      </p>
-
-      <p style="color: #B8860B; font-weight: 600; margin-top: 5px;">
-        🏆 학부생논문상 수상 (Undergraduate Paper Award)
-      </p>
-      
-    </div>
-
-    <div class="publication-item">
-      <p class="paper-title">
-        다중 신뢰도 지표 및 지수이동평균(EMA) 궤적 예측을 활용한 무인기 표적 재탐지 기법
-      </p>
-
-      <p class="paper-authors">
-        <strong>이정우</strong>, 고대일, 김필은
-      </p>
-
-      <p class="paper-venue">
-        2026년도 한국항공우주학회 춘계학술대회, 2026
-      </p>
-    </div>
-  </div>
-
-
-  <!-- Domestic Journal -->
-  <div class="pub-category">
-    <h3 class="category-title">Domestic Journal</h3>
-
-    <div class="publication-year">
-      <h4>2026</h4>
-    </div>
-
-    <div class="publication-item">
-      <p class="paper-title">
-        복잡한 상황에 대응 가능한 무인기 시각 객체 추적:
-        동적 가중치 제어 기반의 상관 필터 추적기 및 CNN 결합 확장
-      </p>
-
-      <p class="paper-authors">
-        <strong>이정우</strong>, 고대일, 권구용, 황재기, 장현성, 하남구, 김선옥, 김필은
-      </p>
-
-      <p class="paper-venue">
-        방송공학회논문지, Vol. 31, No. 4, pp. 765-781, 2026
-
-    </div>
-    
-    <div class="publication-item">
-      <p class="paper-title">
-        동적 환경에서의 강건한 UAV 표적 추적:
-        신뢰도 기반의 적응형 DCF 재탐지 기법
-      </p>
-    
-      <p class="paper-authors">
-        <strong>이정우</strong>, 고대일, 권구용, 황재기, 장현성, 하남구, 김선옥, 김필은
-      </p>
-    
-      <p class="paper-venue">
-        제어로봇시스템학회 논문지, Vol. 32, No. 5, pp. 580-587, 2026
-      </p>
-    </div>
-  </div>
-
-
-  
-</section>
-
+    <section id="awards">
+      <h2>Awards</h2>
+      <ul class="news-list"><li><time datetime="2026">2026</time><span>Undergraduate Paper Award, 제어로봇시스템학회 학술대회</span></li></ul>
     </section>
-
   </main>
-
+</div>
+<footer><p>© 2026 Jeongwoo Lee <a href="#top">Back to top</a></p></footer>
 </body>
 </html>
