@@ -32,8 +32,7 @@ h2 { font-size: 1.55rem; letter-spacing: -.012em; margin: 3.5rem 0 1.1rem; }
 .pub { margin: 0 -.55rem; padding: .9rem .55rem; border-radius: 6px; transition: background-color 140ms ease; }
 .pub:hover { background: rgb(59 101 74 / 3.5%); }
 .pub p { margin: .15rem 0 0; }
-.pub .pub-title { font: 500 1.13rem/1.35 var(--serif); margin-top: 0; }
-.pub[lang="ko"] .pub-title { font-family: "Noto Serif KR", Batang, var(--serif); }
+.pub .pub-title { font: 500 1.13rem/1.35 var(--sans); margin-top: 0; }
 .pub-authors, .pub-venue { font-size: .9rem; color: var(--muted); }
 .pub-authors strong { color: var(--ink); font-weight: 600; }
 .pub-type { font-size: .82rem; color: var(--muted); font-style: italic; }
