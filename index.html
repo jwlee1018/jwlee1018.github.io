@@ -8,30 +8,35 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Source+Sans+3:wght@400;500;600;700&amp;family=STIX+Two+Text:ital,wght@0,400;0,500;0,600;1,400&amp;display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="style.css?v=3">
+  <link rel="stylesheet" href="style.css?v=4">
 </head>
-<body>
-<div class="layout" id="top">
-  <aside class="sidebar">
-    <img class="portrait" src="assets/profile.jpg" alt="Portrait of Jeongwoo Lee" width="224" height="224">
-    <h1>Jeongwoo Lee</h1>
-    <p class="tagline">Master's Student<br>Yonsei University</p>
-    <ul class="contact-links">
-      <li><a href="mailto:jeongul1018@yonsei.ac.kr">Email</a></li>
-      <li><a href="https://github.com/jwlee1018">GitHub</a></li>
-      <li><a href="https://www.linkedin.com/in/jeongwoo-lee-2aa8a0414">LinkedIn</a></li>
-    </ul>
-    <nav class="side-nav" aria-label="Sections">
+<body id="top">
+<header class="site-header">
+  <div class="header-inner">
+    <a class="site-name" href="#top">Jeongwoo Lee</a>
+    <nav class="top-nav" aria-label="Sections">
       <a href="#about">About</a>
       <a href="#news">News</a>
       <a href="#publications">Publications</a>
       <a href="#education">Education</a>
     </nav>
-  </aside>
+  </div>
+</header>
+<div class="layout">
   <main>
     <section class="bio" id="about" aria-label="About me">
-      <p>I am a master's student in Electrical and Electronic Engineering at <a href="https://www.yonsei.ac.kr/">Yonsei University</a>.</p>
-      <p>My research interests include <em>computer vision and deep learning</em>. I am currently interested in robust correlation filter-based visual object tracking, point tracking, and deep learning-based perception for autonomous systems.</p>
+      <div class="profile-info">
+        <h1>Jeongwoo Lee</h1>
+        <p class="tagline">Master's Student, Yonsei University</p>
+        <p>I am a master's student in Electrical and Electronic Engineering at <a href="https://www.yonsei.ac.kr/">Yonsei University</a>.</p>
+        <p>My research interests include <em>computer vision and deep learning</em>. I am currently interested in robust correlation filter-based visual object tracking, point tracking, and deep learning-based perception for autonomous systems.</p>
+        <ul class="contact-links" aria-label="Contact links">
+          <li><a href="mailto:jeongul1018@yonsei.ac.kr">Email</a></li>
+          <li><a href="https://github.com/jwlee1018">GitHub</a></li>
+          <li><a href="https://www.linkedin.com/in/jeongwoo-lee-2aa8a0414">LinkedIn</a></li>
+        </ul>
+      </div>
+      <img class="portrait" src="assets/profile.jpg" alt="Portrait of Jeongwoo Lee" width="224" height="224">
     </section>
     <section id="news">
       <h2>News</h2>
@@ -85,7 +90,7 @@
         <p class="pub-title"> 복잡한 상황에 대응 가능한 무인기 시각 객체 추적: 동적 가중치 제어 기반의 상관 필터 추적기 및 CNN 결합 확장 </p>
         <p class="pub-authors">
         <strong>이정우</strong>, 고대일, 권구용, 황재기, 장현성, 하남구, 김선옥, 김필은 </p>
-        <p class="pub-venue"> 방송공학회논문지, Vol. 31, No. 4, pp. 765-781, 2026</p>
+        <p class="pub-venue"> 방송공학회논문지, Vol. 31, No. 4, pp. 765-781, 2026 </p>
         <p class="pub-type" lang="en">Domestic Journal</p>
       </article>
       <article class="pub" lang="ko">
@@ -98,20 +103,20 @@
     </section>
     <section id="education">
       <h2>Education</h2>
-    
+
       <div class="entry">
         <p class="entry-title">Yonsei University</p>
         <p class="entry-detail">M.S. in Electrical and Electronic Engineering</p>
         <p class="entry-detail">Sep 2026 – Present</p>
       </div>
-    
+
       <div class="entry">
         <p class="entry-title">Korea Aerospace University</p>
         <p class="entry-detail">B.S. in Electronics and Information Engineering</p>
         <p class="entry-detail">Mar 2021 – Aug 2026</p>
         <p class="entry-detail"><em>Early Graduation, Summa Cum Laude</em></p>
       </div>
-    
+
     </section>
   </main>
 </div>
